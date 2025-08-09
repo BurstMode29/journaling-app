@@ -1,14 +1,17 @@
 # Journaling CLI App
 
-A simple command-line journaling application that helps you capture thoughts, track daily experiences, and manage personal notes efficiently from your terminal.
+A command-line journaling application for personal note-taking and thought tracking.
 
-## Features
+## Project Overview
 
-- **Quick Entry Creation**: Add journal entries with timestamps
-- **List & Browse**: View all entries in chronological order  
-- **Search**: Find entries by keyword
-- **Delete**: Remove unwanted entries
-- **JSON Storage**: Human-readable data format for easy backup
+This project will be developed using Scrum methodology with incremental feature delivery. The application will help users manage personal journal entries through a simple command-line interface.
+
+## Planned Features
+
+- Journal entry creation and management
+- Search and filtering capabilities  
+- Data persistence in JSON format
+- Command-line interface
 
 ## Installation
 
@@ -18,58 +21,23 @@ A simple command-line journaling application that helps you capture thoughts, tr
    cd journaling-app
    ```
 
-2. Make the journal script executable:
+2. Run the application:
    ```bash
-   chmod +x src/journal.py
+   python3 src/journal.py
    ```
 
-## Usage
+## Development Process
 
-### Add a new entry
-```bash
-python src/journal.py add "Your journal entry here"
-```
+This project follows proper Git workflow with feature branches and Pull Requests:
 
-### List all entries
-```bash
-python src/journal.py list
-```
+- **main branch**: Production-ready code
+- **develop branch**: Integration of completed features
+- **feature branches**: Individual user story implementation
 
-### Search entries
-```bash
-python src/journal.py search "keyword"
-```
+See `/docs` folder for complete Scrum documentation including Product Backlog, User Stories, and Test Plans.
 
-### Delete an entry
-```bash
-python src/journal.py delete <entry-id>
-```
+## Current Status
 
-### Show help
-```bash
-python src/journal.py help
-```
+🚧 **Initial Setup Complete** - Ready for feature implementation following Scrum sprint planning.
 
-## Data Storage
-
-Journal entries are stored in `journal.json` in the application directory. This file is created automatically on first use and contains all your entries in JSON format for easy backup and portability.
-
-## Development
-
-This project follows Scrum methodology with comprehensive documentation in the `/docs` folder:
-
-- Product Backlog and User Stories
-- Test Plans and Test Cases  
-- Definition of Done
-- Bug tracking and changelog
-
-## Contributing
-
-1. Create a feature branch: `git checkout -b feature/your-feature`
-2. Make your changes and add tests
-3. Commit with descriptive messages
-4. Create a Pull Request
-
-## License
-
-This project is open source and available under the MIT License.
+Features will be implemented incrementally with proper testing and code review through Pull Requests.
